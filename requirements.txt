@@ -1,0 +1,22 @@
+fastapi>=0.115,<0.120
+uvicorn[standard]>=0.30,<0.35
+pydantic>=2.7,<3
+pydantic-settings>=2.3,<3
+pandas>=2.2,<3
+numpy>=1.26,<3
+pykrx>=1.0.51
+finance-datareader>=0.9.66
+requests>=2.32
+beautifulsoup4>=4.12
+lxml>=5.2
+tenacity>=8.3,<10
+langgraph>=0.2,<0.3
+langchain-core>=0.3,<0.4
+# pandas-ta requires Python>=3.12 on PyPI; core indicators are implemented natively
+# in app/utils/indicators.py so the service does not hard-depend on it. Install
+# manually (`pip install pandas-ta`) on Python 3.12+ if you want to cross-check.
+APScheduler>=3.10,<4
+python-dotenv>=1.0
+httpx>=0.27
+pytest>=8.2
+pytest-asyncio>=0.23
